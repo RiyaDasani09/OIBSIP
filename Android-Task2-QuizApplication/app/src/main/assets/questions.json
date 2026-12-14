@@ -1,0 +1,3259 @@
+{
+  "subjects": [
+    {
+      "name": "Mathematics",
+      "questions": [
+        {
+          "question": "What is 8 + 7?",
+          "options": [
+            "14",
+            "15",
+            "16",
+            "17"
+          ],
+          "answer": 1,
+          "explanation": "8 + 7 = 15.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is 9 × 6?",
+          "options": [
+            "45",
+            "52",
+            "54",
+            "56"
+          ],
+          "answer": 2,
+          "explanation": "9 multiplied by 6 equals 54.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is 81 ÷ 9?",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "answer": 2,
+          "explanation": "81 divided by 9 equals 9.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which number is even?",
+          "options": [
+            "13",
+            "17",
+            "22",
+            "29"
+          ],
+          "answer": 2,
+          "explanation": "22 is divisible by 2.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is 25% of 100?",
+          "options": [
+            "20",
+            "25",
+            "30",
+            "35"
+          ],
+          "answer": 1,
+          "explanation": "25% means 25 out of 100.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the perimeter of a square with side 4 cm?",
+          "options": [
+            "8 cm",
+            "12 cm",
+            "16 cm",
+            "20 cm"
+          ],
+          "answer": 2,
+          "explanation": "Perimeter of a square is 4 × side.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is 3²?",
+          "options": [
+            "6",
+            "8",
+            "9",
+            "12"
+          ],
+          "answer": 2,
+          "explanation": "3² means 3 × 3 = 9.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which is the smallest fraction?",
+          "options": [
+            "1/2",
+            "1/4",
+            "3/4",
+            "2/3"
+          ],
+          "answer": 1,
+          "explanation": "One quarter is smaller than the other listed fractions.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is 0.5 written as a fraction in simplest form?",
+          "options": [
+            "1/5",
+            "1/2",
+            "2/5",
+            "5/1"
+          ],
+          "answer": 1,
+          "explanation": "0.5 = 5/10 = 1/2.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "How many degrees are in a right angle?",
+          "options": [
+            "45°",
+            "60°",
+            "90°",
+            "180°"
+          ],
+          "answer": 2,
+          "explanation": "A right angle measures 90 degrees.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is 120 − 45?",
+          "options": [
+            "65",
+            "70",
+            "75",
+            "85"
+          ],
+          "answer": 2,
+          "explanation": "120 − 45 = 75.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the next number: 2, 4, 6, 8, __?",
+          "options": [
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "answer": 1,
+          "explanation": "The sequence increases by 2 each time.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "How many sides does a hexagon have?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": 1,
+          "explanation": "A hexagon has six sides.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is 7 × 8?",
+          "options": [
+            "54",
+            "56",
+            "58",
+            "64"
+          ],
+          "answer": 1,
+          "explanation": "7 multiplied by 8 equals 56.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the place value of 5 in 352?",
+          "options": [
+            "5",
+            "50",
+            "500",
+            "5000"
+          ],
+          "answer": 1,
+          "explanation": "The digit 5 is in the tens place, so its value is 50.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is 1 kilometre in metres?",
+          "options": [
+            "100",
+            "500",
+            "1000",
+            "10000"
+          ],
+          "answer": 2,
+          "explanation": "One kilometre equals 1000 metres.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the average of 4 and 8?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "answer": 2,
+          "explanation": "(4 + 8) ÷ 2 = 6.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which number is a prime number?",
+          "options": [
+            "9",
+            "15",
+            "17",
+            "21"
+          ],
+          "answer": 2,
+          "explanation": "17 has exactly two positive factors: 1 and 17.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is 3/4 of 20?",
+          "options": [
+            "10",
+            "12",
+            "15",
+            "18"
+          ],
+          "answer": 2,
+          "explanation": "20 × 3/4 = 15.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the area of a rectangle 5 cm long and 3 cm wide?",
+          "options": [
+            "8 cm²",
+            "15 cm²",
+            "16 cm²",
+            "30 cm²"
+          ],
+          "answer": 1,
+          "explanation": "Area = length × width = 5 × 3 = 15 cm².",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is 14 + 19?",
+          "options": [
+            "31",
+            "32",
+            "33",
+            "34"
+          ],
+          "answer": 2,
+          "explanation": "14 + 19 = 33.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is 1000 − 375?",
+          "options": [
+            "525",
+            "575",
+            "625",
+            "675"
+          ],
+          "answer": 2,
+          "explanation": "1000 − 375 = 625.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "How many minutes are in 2 hours?",
+          "options": [
+            "60",
+            "90",
+            "120",
+            "180"
+          ],
+          "answer": 2,
+          "explanation": "2 × 60 = 120 minutes.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which is equivalent to 2/4?",
+          "options": [
+            "1/4",
+            "1/2",
+            "2/3",
+            "3/4"
+          ],
+          "answer": 1,
+          "explanation": "2/4 simplifies to 1/2.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the Roman numeral for 10?",
+          "options": [
+            "V",
+            "X",
+            "L",
+            "C"
+          ],
+          "answer": 1,
+          "explanation": "The Roman numeral X represents 10.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is 15% of 200?",
+          "options": [
+            "15",
+            "20",
+            "25",
+            "30"
+          ],
+          "answer": 3,
+          "explanation": "0.15 × 200 = 30.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the sum of the angles in a triangle?",
+          "options": [
+            "90°",
+            "180°",
+            "270°",
+            "360°"
+          ],
+          "answer": 1,
+          "explanation": "The interior angles of a triangle total 180 degrees.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is 6³?",
+          "options": [
+            "18",
+            "36",
+            "126",
+            "216"
+          ],
+          "answer": 3,
+          "explanation": "6³ = 6 × 6 × 6 = 216.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which decimal is greatest?",
+          "options": [
+            "0.09",
+            "0.19",
+            "0.29",
+            "0.9"
+          ],
+          "answer": 3,
+          "explanation": "0.9 is greater than 0.29, 0.19 and 0.09.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "If one pen costs ₹12, what is the cost of 5 pens?",
+          "options": [
+            "₹50",
+            "₹55",
+            "₹60",
+            "₹65"
+          ],
+          "answer": 2,
+          "explanation": "5 × ₹12 = ₹60.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Solve: 3x + 5 = 20.",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 2,
+          "explanation": "3x = 15, so x = 5.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is the HCF of 24 and 36?",
+          "options": [
+            "6",
+            "8",
+            "12",
+            "18"
+          ],
+          "answer": 2,
+          "explanation": "12 is the greatest number that divides both 24 and 36.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is the LCM of 6 and 8?",
+          "options": [
+            "12",
+            "18",
+            "24",
+            "48"
+          ],
+          "answer": 2,
+          "explanation": "The least common multiple of 6 and 8 is 24.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "A shirt marked ₹800 is discounted by 10%. What is its sale price?",
+          "options": [
+            "₹700",
+            "₹720",
+            "₹740",
+            "₹760"
+          ],
+          "answer": 1,
+          "explanation": "10% of 800 is 80; 800 − 80 = 720.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Find the simple interest on ₹1000 at 5% per year for 2 years.",
+          "options": [
+            "₹50",
+            "₹100",
+            "₹150",
+            "₹200"
+          ],
+          "answer": 1,
+          "explanation": "SI = PRT/100 = 1000 × 5 × 2 / 100 = ₹100.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is the median of 3, 7, 9, 11, 15?",
+          "options": [
+            "7",
+            "9",
+            "10",
+            "11"
+          ],
+          "answer": 1,
+          "explanation": "The middle value in the ordered list is 9.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "A car travels 150 km in 3 hours. What is its average speed?",
+          "options": [
+            "30 km/h",
+            "40 km/h",
+            "50 km/h",
+            "60 km/h"
+          ],
+          "answer": 2,
+          "explanation": "Speed = distance/time = 150/3 = 50 km/h.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is the value of 2(4 + 3) − 5?",
+          "options": [
+            "7",
+            "9",
+            "11",
+            "14"
+          ],
+          "answer": 1,
+          "explanation": "2 × (4 + 3) − 5 = 14 − 5 = 9.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "If 5 notebooks cost ₹175, what is the cost of 8 notebooks at the same rate?",
+          "options": [
+            "₹240",
+            "₹260",
+            "₹280",
+            "₹300"
+          ],
+          "answer": 2,
+          "explanation": "One notebook costs ₹35; 8 cost ₹280.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is the area of a circle with radius 7 cm? Use π = 22/7.",
+          "options": [
+            "44 cm²",
+            "77 cm²",
+            "154 cm²",
+            "308 cm²"
+          ],
+          "answer": 2,
+          "explanation": "Area = πr² = 22/7 × 7 × 7 = 154 cm².",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "A number increases from 80 to 100. What is the percentage increase?",
+          "options": [
+            "20%",
+            "25%",
+            "30%",
+            "40%"
+          ],
+          "answer": 1,
+          "explanation": "Increase is 20; 20/80 × 100 = 25%.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Simplify the ratio 18:24.",
+          "options": [
+            "2:3",
+            "3:4",
+            "4:5",
+            "6:8"
+          ],
+          "answer": 1,
+          "explanation": "Divide both terms by 6 to get 3:4.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is the value of 5² − 4²?",
+          "options": [
+            "7",
+            "9",
+            "11",
+            "13"
+          ],
+          "answer": 1,
+          "explanation": "25 − 16 = 9.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "If x/4 = 7, what is x?",
+          "options": [
+            "11",
+            "21",
+            "28",
+            "32"
+          ],
+          "answer": 2,
+          "explanation": "Multiplying both sides by 4 gives x = 28.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is the probability of getting an even number on a fair six-sided die?",
+          "options": [
+            "1/6",
+            "1/3",
+            "1/2",
+            "2/3"
+          ],
+          "answer": 2,
+          "explanation": "Three of the six outcomes are even, so 3/6 = 1/2.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Find the mean of 6, 8, 10, 12.",
+          "options": [
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "answer": 1,
+          "explanation": "(6 + 8 + 10 + 12)/4 = 9.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "A train 120 m long passes a pole in 6 seconds. Find its speed.",
+          "options": [
+            "10 m/s",
+            "15 m/s",
+            "20 m/s",
+            "25 m/s"
+          ],
+          "answer": 2,
+          "explanation": "Speed = 120/6 = 20 m/s.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is 3/5 expressed as a percentage?",
+          "options": [
+            "30%",
+            "40%",
+            "50%",
+            "60%"
+          ],
+          "answer": 3,
+          "explanation": "3/5 × 100 = 60%.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "The circumference of a circle is 44 cm. Find its radius using π = 22/7.",
+          "options": [
+            "5 cm",
+            "6 cm",
+            "7 cm",
+            "14 cm"
+          ],
+          "answer": 2,
+          "explanation": "2πr = 44, so r = 7 cm.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Solve: 2x − 7 = 13.",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "answer": 3,
+          "explanation": "2x = 20, therefore x = 10.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "A shopkeeper buys an item for ₹500 and sells it for ₹575. Find the profit percentage.",
+          "options": [
+            "10%",
+            "12%",
+            "15%",
+            "20%"
+          ],
+          "answer": 2,
+          "explanation": "Profit = 75; 75/500 × 100 = 15%.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Convert 2.5 hours into minutes.",
+          "options": [
+            "120",
+            "135",
+            "150",
+            "180"
+          ],
+          "answer": 2,
+          "explanation": "2.5 × 60 = 150 minutes.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is the sum of the first 10 positive integers?",
+          "options": [
+            "45",
+            "50",
+            "55",
+            "60"
+          ],
+          "answer": 2,
+          "explanation": "n(n+1)/2 = 10 × 11 / 2 = 55.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "If 4 workers finish a job in 6 days, how many worker-days are required?",
+          "options": [
+            "10",
+            "18",
+            "24",
+            "30"
+          ],
+          "answer": 2,
+          "explanation": "Total work = 4 × 6 = 24 worker-days.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is the value of (−6) × (−4)?",
+          "options": [
+            "−24",
+            "−10",
+            "10",
+            "24"
+          ],
+          "answer": 3,
+          "explanation": "The product of two negative numbers is positive: 24.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Find the next term: 3, 6, 12, 24, __.",
+          "options": [
+            "30",
+            "36",
+            "42",
+            "48"
+          ],
+          "answer": 3,
+          "explanation": "Each term is multiplied by 2.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "A rectangle has perimeter 30 cm and length 9 cm. Find its width.",
+          "options": [
+            "5 cm",
+            "6 cm",
+            "7 cm",
+            "8 cm"
+          ],
+          "answer": 1,
+          "explanation": "2(l + w) = 30, so l + w = 15 and w = 6.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is 40% of 350?",
+          "options": [
+            "120",
+            "130",
+            "140",
+            "150"
+          ],
+          "answer": 2,
+          "explanation": "0.40 × 350 = 140.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "If 12 is 30% of a number, what is the number?",
+          "options": [
+            "30",
+            "36",
+            "40",
+            "48"
+          ],
+          "answer": 2,
+          "explanation": "Number = 12/0.30 = 40.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Evaluate 2³ + 3² × 2.",
+          "options": [
+            "20",
+            "22",
+            "26",
+            "30"
+          ],
+          "answer": 2,
+          "explanation": "Powers first: 8 + 9 × 2 = 26.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "If the roots of x² − 5x + 6 = 0 are p and q, what is p + q?",
+          "options": [
+            "−6",
+            "−5",
+            "5",
+            "6"
+          ],
+          "answer": 2,
+          "explanation": "For ax² + bx + c, the sum of roots is −b/a = 5.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "A sum doubles in 8 years at simple interest. What is the annual rate?",
+          "options": [
+            "10%",
+            "12.5%",
+            "15%",
+            "20%"
+          ],
+          "answer": 1,
+          "explanation": "Interest equals principal in 8 years; rate = 100/8 = 12.5%.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "If sin θ = 3/5 for an acute angle, what is cos θ?",
+          "options": [
+            "2/5",
+            "3/4",
+            "4/5",
+            "5/4"
+          ],
+          "answer": 2,
+          "explanation": "Using the 3-4-5 triangle, cos θ = 4/5.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "What is the determinant of [[3, 2], [5, 4]]?",
+          "options": [
+            "−2",
+            "2",
+            "12",
+            "22"
+          ],
+          "answer": 1,
+          "explanation": "Determinant = 3×4 − 2×5 = 2.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "A bag has 4 red and 6 blue balls. Two are drawn without replacement. What is the probability both are red?",
+          "options": [
+            "2/15",
+            "4/25",
+            "1/5",
+            "1/3"
+          ],
+          "answer": 0,
+          "explanation": "(4/10) × (3/9) = 12/90 = 2/15.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "What is the sum of the interior angles of a 12-sided polygon?",
+          "options": [
+            "1440°",
+            "1620°",
+            "1800°",
+            "1980°"
+          ],
+          "answer": 2,
+          "explanation": "(n − 2) × 180 = 10 × 180 = 1800°.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "If log₂ x = 5, find x.",
+          "options": [
+            "10",
+            "16",
+            "25",
+            "32"
+          ],
+          "answer": 3,
+          "explanation": "log₂x = 5 means x = 2⁵ = 32.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "The 5th term of an AP is 18 and the common difference is 3. Find the first term.",
+          "options": [
+            "3",
+            "6",
+            "9",
+            "12"
+          ],
+          "answer": 1,
+          "explanation": "a₅ = a + 4d; a = 18 − 12 = 6.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Find the coefficient of x² in (x + 2)⁴.",
+          "options": [
+            "8",
+            "16",
+            "24",
+            "32"
+          ],
+          "answer": 2,
+          "explanation": "The x² term is C(4,2)x²(2²), coefficient 6×4 = 24.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "A 20% increase followed by a 20% decrease gives what net change?",
+          "options": [
+            "No change",
+            "4% decrease",
+            "4% increase",
+            "2% decrease"
+          ],
+          "answer": 1,
+          "explanation": "1.2 × 0.8 = 0.96, a net decrease of 4%.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "If A:B = 2:3 and B:C = 4:5, find A:C.",
+          "options": [
+            "8:15",
+            "2:5",
+            "3:5",
+            "4:15"
+          ],
+          "answer": 0,
+          "explanation": "Make B equal: A:B = 8:12 and B:C = 12:15; hence 8:15.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "What is the derivative of 3x² − 4x + 7 with respect to x?",
+          "options": [
+            "6x − 4",
+            "3x − 4",
+            "6x + 7",
+            "x² − 4"
+          ],
+          "answer": 0,
+          "explanation": "Differentiate term by term: 6x − 4.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Evaluate ∫ 2x dx.",
+          "options": [
+            "x² + C",
+            "2x² + C",
+            "x + C",
+            "x³/3 + C"
+          ],
+          "answer": 0,
+          "explanation": "The antiderivative of 2x is x² + C.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "A circle has area 616 cm². Find its radius using π = 22/7.",
+          "options": [
+            "7 cm",
+            "10 cm",
+            "14 cm",
+            "21 cm"
+          ],
+          "answer": 2,
+          "explanation": "r² = 616 × 7/22 = 196, so r = 14 cm.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "If 3^(x+1) = 81, find x.",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "explanation": "81 = 3⁴, so x + 1 = 4 and x = 3.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Two dice are rolled. What is the probability that their sum is 7?",
+          "options": [
+            "1/12",
+            "1/9",
+            "1/6",
+            "1/4"
+          ],
+          "answer": 2,
+          "explanation": "Six of the 36 equally likely outcomes sum to 7; 6/36 = 1/6.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "The roots of x² + 7x + 12 = 0 are:",
+          "options": [
+            "−3 and −4",
+            "3 and 4",
+            "−2 and −6",
+            "2 and 6"
+          ],
+          "answer": 0,
+          "explanation": "(x + 3)(x + 4) = 0, giving −3 and −4.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Find the 10th term of the geometric progression 2, 6, 18, ...",
+          "options": [
+            "19683",
+            "29524",
+            "39366",
+            "59049"
+          ],
+          "answer": 2,
+          "explanation": "a₁₀ = 2 × 3⁹ = 39366.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "If the mean of 5 numbers is 18, what is their total?",
+          "options": [
+            "80",
+            "85",
+            "90",
+            "95"
+          ],
+          "answer": 2,
+          "explanation": "Total = mean × count = 18 × 5 = 90.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "A cone has radius 3 cm and height 4 cm. Find its volume.",
+          "options": [
+            "12π cm³",
+            "18π cm³",
+            "24π cm³",
+            "36π cm³"
+          ],
+          "answer": 0,
+          "explanation": "Volume = (1/3)πr²h = (1/3)π×9×4 = 12π cm³.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "If a matrix is 2×3, how many elements does it contain?",
+          "options": [
+            "5",
+            "6",
+            "8",
+            "9"
+          ],
+          "answer": 1,
+          "explanation": "A 2 by 3 matrix contains 2 × 3 = 6 elements.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Solve the inequality 3x − 2 > 10.",
+          "options": [
+            "x > 2",
+            "x > 3",
+            "x < 4",
+            "x > 4"
+          ],
+          "answer": 3,
+          "explanation": "3x > 12, hence x > 4.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "The distance between (1,2) and (4,6) is:",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 2,
+          "explanation": "Distance = √((4−1)²+(6−2)²) = √25 = 5.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "If the probability of an event is 0.35, what is the probability it does not occur?",
+          "options": [
+            "0.35",
+            "0.55",
+            "0.65",
+            "0.75"
+          ],
+          "answer": 2,
+          "explanation": "Complementary probability = 1 − 0.35 = 0.65.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Find the sum of the first 20 terms of the AP 2, 5, 8, ...",
+          "options": [
+            "590",
+            "600",
+            "610",
+            "620"
+          ],
+          "answer": 2,
+          "explanation": "S₂₀ = 20/2[2×2 + 19×3] = 10×61 = 610.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "A number is chosen from 1 to 50. What is the probability it is a multiple of 7?",
+          "options": [
+            "6/50",
+            "7/50",
+            "1/7",
+            "1/5"
+          ],
+          "answer": 1,
+          "explanation": "The multiples are 7, 14, 21, 28, 35, 42 and 49: 7 out of 50.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "If tan θ = 1 and θ is acute, θ equals:",
+          "options": [
+            "30°",
+            "45°",
+            "60°",
+            "90°"
+          ],
+          "answer": 1,
+          "explanation": "tan 45° = 1.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "The quadratic equation has equal roots when its discriminant is:",
+          "options": [
+            "Negative",
+            "Zero",
+            "Positive",
+            "One"
+          ],
+          "answer": 1,
+          "explanation": "Equal real roots occur when b² − 4ac = 0.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "If f(x)=x³, what is f'(2)?",
+          "options": [
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          "answer": 3,
+          "explanation": "f'(x)=3x², so f'(2)=12.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "A principal of ₹5000 earns ₹600 simple interest in 3 years. Find the annual rate.",
+          "options": [
+            "3%",
+            "4%",
+            "5%",
+            "6%"
+          ],
+          "answer": 1,
+          "explanation": "R = SI×100/(P×T) = 600×100/(5000×3) = 4%.",
+          "difficulty": "Hard"
+        }
+      ]
+    },
+    {
+      "name": "English Grammar",
+      "questions": [
+        {
+          "question": "Choose the correct article: ___ apple a day keeps the doctor away.",
+          "options": [
+            "A",
+            "An",
+            "The",
+            "No article"
+          ],
+          "answer": 1,
+          "explanation": "Use 'an' before a vowel sound.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the plural of 'child'?",
+          "options": [
+            "Childs",
+            "Childes",
+            "Children",
+            "Childrens"
+          ],
+          "answer": 2,
+          "explanation": "The plural form of child is children.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Choose the correct verb: She ___ to school every day.",
+          "options": [
+            "go",
+            "goes",
+            "going",
+            "gone"
+          ],
+          "answer": 1,
+          "explanation": "With third-person singular 'she', use 'goes'.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which word is a noun?",
+          "options": [
+            "Quickly",
+            "Beautiful",
+            "Teacher",
+            "Run"
+          ],
+          "answer": 2,
+          "explanation": "Teacher names a person, so it is a noun.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Choose the opposite of 'ancient'.",
+          "options": [
+            "Old",
+            "Modern",
+            "Historic",
+            "Traditional"
+          ],
+          "answer": 1,
+          "explanation": "Modern is the opposite of ancient.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Choose the synonym of 'happy'.",
+          "options": [
+            "Angry",
+            "Joyful",
+            "Tired",
+            "Afraid"
+          ],
+          "answer": 1,
+          "explanation": "Joyful means happy.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Identify the pronoun: 'They are playing outside.'",
+          "options": [
+            "They",
+            "Playing",
+            "Outside",
+            "Are"
+          ],
+          "answer": 0,
+          "explanation": "They replaces the names of people and is a pronoun.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Choose the correct spelling.",
+          "options": [
+            "Beautifull",
+            "Beutiful",
+            "Beautiful",
+            "Beautifal"
+          ],
+          "answer": 2,
+          "explanation": "Beautiful is the correct spelling.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which punctuation mark ends a direct question?",
+          "options": [
+            ".",
+            ",",
+            "?",
+            ";"
+          ],
+          "answer": 2,
+          "explanation": "A question mark ends a direct question.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Choose the past tense of 'write'.",
+          "options": [
+            "Writed",
+            "Written",
+            "Wrote",
+            "Writing"
+          ],
+          "answer": 2,
+          "explanation": "The simple past tense of write is wrote.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which is an adjective?",
+          "options": [
+            "Soft",
+            "Softly",
+            "Soften",
+            "Softness"
+          ],
+          "answer": 0,
+          "explanation": "Soft describes a noun.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Choose the correct preposition: The book is ___ the table.",
+          "options": [
+            "At",
+            "On",
+            "By",
+            "Into"
+          ],
+          "answer": 1,
+          "explanation": "On indicates that the book rests on the table.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the comparative form of 'tall'?",
+          "options": [
+            "Tallest",
+            "More tall",
+            "Taller",
+            "Talling"
+          ],
+          "answer": 2,
+          "explanation": "The comparative form is taller.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Choose the correct form: I ___ a student.",
+          "options": [
+            "Am",
+            "Is",
+            "Are",
+            "Be"
+          ],
+          "answer": 0,
+          "explanation": "The correct verb with I is am.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which word is an adverb?",
+          "options": [
+            "Careful",
+            "Carefully",
+            "Care",
+            "Caring"
+          ],
+          "answer": 1,
+          "explanation": "Carefully describes how an action is done.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Choose the correct conjunction: I was tired, ___ I finished my work.",
+          "options": [
+            "But",
+            "Because",
+            "Or",
+            "Unless"
+          ],
+          "answer": 0,
+          "explanation": "But connects contrasting ideas.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the opposite of 'generous'?",
+          "options": [
+            "Kind",
+            "Selfish",
+            "Helpful",
+            "Friendly"
+          ],
+          "answer": 1,
+          "explanation": "Selfish is the opposite of generous.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Choose the plural of 'mouse'.",
+          "options": [
+            "Mouses",
+            "Mices",
+            "Mouse",
+            "Mice"
+          ],
+          "answer": 3,
+          "explanation": "The irregular plural of mouse is mice.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which sentence is grammatically correct?",
+          "options": [
+            "He don't know.",
+            "He doesn't know.",
+            "He not know.",
+            "He doesn't knows."
+          ],
+          "answer": 1,
+          "explanation": "Doesn't is followed by the base verb know.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Choose the correct article: She bought ___ umbrella.",
+          "options": [
+            "A",
+            "An",
+            "The only",
+            "No article"
+          ],
+          "answer": 1,
+          "explanation": "Umbrella begins with a vowel sound.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Identify the verb: 'Birds fly in the sky.'",
+          "options": [
+            "Birds",
+            "Fly",
+            "Sky",
+            "The"
+          ],
+          "answer": 1,
+          "explanation": "Fly expresses the action.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the feminine form of 'king'?",
+          "options": [
+            "Queen",
+            "Princess",
+            "Duchess",
+            "Lady"
+          ],
+          "answer": 0,
+          "explanation": "The feminine counterpart of king is queen.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Choose the correct possessive form for one girl.",
+          "options": [
+            "Girls bag",
+            "Girl's bag",
+            "Girls' bag",
+            "Girl bag's"
+          ],
+          "answer": 1,
+          "explanation": "An apostrophe plus s shows singular possession.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which word is a conjunction?",
+          "options": [
+            "And",
+            "Under",
+            "Very",
+            "Bright"
+          ],
+          "answer": 0,
+          "explanation": "And joins words or clauses.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Choose the correct spelling.",
+          "options": [
+            "Receive",
+            "Recieve",
+            "Receeve",
+            "Receve"
+          ],
+          "answer": 0,
+          "explanation": "Receive follows the spelling rule 'i before e' after c.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the past tense of 'eat'?",
+          "options": [
+            "Eated",
+            "Ate",
+            "Eaten",
+            "Eating"
+          ],
+          "answer": 1,
+          "explanation": "The simple past tense is ate.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Choose the synonym of 'begin'.",
+          "options": [
+            "Finish",
+            "Start",
+            "Close",
+            "Stop"
+          ],
+          "answer": 1,
+          "explanation": "Start means begin.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which sentence uses capitalization correctly?",
+          "options": [
+            "india is large.",
+            "India is large.",
+            "INDia is large.",
+            "india Is Large."
+          ],
+          "answer": 1,
+          "explanation": "The first word and proper noun India are capitalized.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Choose the correct question word: ___ is your name?",
+          "options": [
+            "Where",
+            "When",
+            "What",
+            "Who"
+          ],
+          "answer": 2,
+          "explanation": "What asks for a name or thing.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the collective noun for a group of lions?",
+          "options": [
+            "Herd",
+            "Pack",
+            "Pride",
+            "Flock"
+          ],
+          "answer": 2,
+          "explanation": "A group of lions is called a pride.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Choose the correct tense: By next June, she ___ her degree.",
+          "options": [
+            "completes",
+            "completed",
+            "will have completed",
+            "has complete"
+          ],
+          "answer": 2,
+          "explanation": "Future perfect describes an action completed before a future time.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct passive form: 'The chef cooked the meal.'",
+          "options": [
+            "The meal cooked the chef.",
+            "The meal was cooked by the chef.",
+            "The meal is cooking by the chef.",
+            "The chef was cooked by the meal."
+          ],
+          "answer": 1,
+          "explanation": "Past simple active changes to was/were + past participle.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct reported speech: He said, 'I am busy.'",
+          "options": [
+            "He said that I am busy.",
+            "He said that he was busy.",
+            "He says he busy.",
+            "He said that he is busy yesterday."
+          ],
+          "answer": 1,
+          "explanation": "In reported speech, present 'am' commonly backshifts to 'was'.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Identify the subordinate clause: 'I stayed home because it was raining.'",
+          "options": [
+            "I stayed home",
+            "Because it was raining",
+            "It was",
+            "Stayed home"
+          ],
+          "answer": 1,
+          "explanation": "Because it was raining is a dependent adverbial clause.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct word: Neither of the answers ___ correct.",
+          "options": [
+            "are",
+            "were",
+            "is",
+            "have"
+          ],
+          "answer": 2,
+          "explanation": "Neither is treated as singular in standard formal usage.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct conditional: If I had known, I ___ you.",
+          "options": [
+            "will help",
+            "would help",
+            "would have helped",
+            "helped"
+          ],
+          "answer": 2,
+          "explanation": "Third conditional uses would have + past participle.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct preposition: She is interested ___ science.",
+          "options": [
+            "on",
+            "at",
+            "in",
+            "for"
+          ],
+          "answer": 2,
+          "explanation": "The standard expression is interested in.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which sentence has correct subject-verb agreement?",
+          "options": [
+            "The list of items are long.",
+            "The list of items is long.",
+            "The items list is long are.",
+            "The list are long."
+          ],
+          "answer": 1,
+          "explanation": "The subject is singular 'list', so use is.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct form: This is the ___ of the two routes.",
+          "options": [
+            "shortest",
+            "shorter",
+            "more short",
+            "most short"
+          ],
+          "answer": 1,
+          "explanation": "Use the comparative form when comparing two routes.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct relative pronoun: The woman ___ called you is my aunt.",
+          "options": [
+            "which",
+            "whose",
+            "who",
+            "where"
+          ],
+          "answer": 2,
+          "explanation": "Who refers to a person acting as the subject.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Select the correctly punctuated sentence.",
+          "options": [
+            "Its raining, lets go.",
+            "It's raining; let's go.",
+            "Its' raining; lets go.",
+            "It's raining lets, go."
+          ],
+          "answer": 1,
+          "explanation": "It's means it is; let's means let us; a semicolon joins related clauses.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct phrasal verb: Please ___ the form before submitting it.",
+          "options": [
+            "fill in",
+            "look after",
+            "give up",
+            "take off"
+          ],
+          "answer": 0,
+          "explanation": "Fill in means complete a form.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What does the idiom 'once in a blue moon' mean?",
+          "options": [
+            "Every day",
+            "Very rarely",
+            "At night",
+            "Unexpectedly soon"
+          ],
+          "answer": 1,
+          "explanation": "The idiom means something happens very rarely.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct word: The medicine had no ___ on him.",
+          "options": [
+            "affect",
+            "effect",
+            "effects to",
+            "effective"
+          ],
+          "answer": 1,
+          "explanation": "Effect is a noun meaning result.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct sentence.",
+          "options": [
+            "She has lived here since 2020.",
+            "She is living here since 2020.",
+            "She lives here since 2020.",
+            "She lived here since 2020 and still."
+          ],
+          "answer": 0,
+          "explanation": "Present perfect is used with since for a continuing situation.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct conjunction: You will not succeed ___ you work hard.",
+          "options": [
+            "if",
+            "unless",
+            "because",
+            "although"
+          ],
+          "answer": 1,
+          "explanation": "Unless means if not.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct degree: No other student is as ___ as Mira.",
+          "options": [
+            "taller",
+            "tallest",
+            "tall",
+            "more tall"
+          ],
+          "answer": 2,
+          "explanation": "The as...as structure takes the positive degree.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct modal: You ___ wear a helmet while riding a motorcycle.",
+          "options": [
+            "might",
+            "must",
+            "could",
+            "would"
+          ],
+          "answer": 1,
+          "explanation": "Must expresses a strong obligation or requirement.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Identify the gerund: 'Swimming is good exercise.'",
+          "options": [
+            "Is",
+            "Good",
+            "Exercise",
+            "Swimming"
+          ],
+          "answer": 3,
+          "explanation": "Swimming functions as a noun, so it is a gerund.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct indirect question.",
+          "options": [
+            "Can you tell me where is the station?",
+            "Can you tell me where the station is?",
+            "Can you tell where is station?",
+            "Can you tell me where does the station?"
+          ],
+          "answer": 1,
+          "explanation": "Indirect questions use statement word order.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct word: There are ___ people in the hall today.",
+          "options": [
+            "less",
+            "fewer",
+            "little",
+            "much"
+          ],
+          "answer": 1,
+          "explanation": "Fewer is used with countable plural nouns.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct sentence using 'used to'.",
+          "options": [
+            "I use to play chess.",
+            "I used to play chess.",
+            "I was use to play chess.",
+            "I used playing chess."
+          ],
+          "answer": 1,
+          "explanation": "Used to + base verb describes a past habit.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct verb: Each of the players ___ a uniform.",
+          "options": [
+            "have",
+            "has",
+            "are having",
+            "were"
+          ],
+          "answer": 1,
+          "explanation": "Each is singular and takes has.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is the meaning of 'meticulous'?",
+          "options": [
+            "Careless",
+            "Very careful and precise",
+            "Very noisy",
+            "Uncertain"
+          ],
+          "answer": 1,
+          "explanation": "Meticulous means showing great attention to detail.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct form: I look forward to ___ you.",
+          "options": [
+            "meet",
+            "met",
+            "meeting",
+            "have meet"
+          ],
+          "answer": 2,
+          "explanation": "In this expression, to is a preposition followed by a gerund.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct passive form: 'They are repairing the road.'",
+          "options": [
+            "The road is repaired by them.",
+            "The road was being repaired.",
+            "The road is being repaired.",
+            "The road has repaired."
+          ],
+          "answer": 2,
+          "explanation": "Present continuous passive uses is/are being + past participle.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct article: He is ___ honest person.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": 1,
+          "explanation": "Honest begins with a vowel sound because h is silent.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which sentence is in the present perfect continuous tense?",
+          "options": [
+            "She studies daily.",
+            "She has studied.",
+            "She has been studying for two hours.",
+            "She was studying."
+          ],
+          "answer": 2,
+          "explanation": "Present perfect continuous uses has/have been + verb-ing.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct word: The principal gave us useful ___.",
+          "options": [
+            "advices",
+            "advice",
+            "an advice",
+            "advises"
+          ],
+          "answer": 1,
+          "explanation": "Advice is an uncountable noun in standard English.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the correct connector: ___ it was raining, the match continued.",
+          "options": [
+            "Despite",
+            "Although",
+            "Because",
+            "Unless"
+          ],
+          "answer": 1,
+          "explanation": "Although introduces a contrasting dependent clause.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Choose the grammatically correct sentence.",
+          "options": [
+            "Had I known, I would have acted differently.",
+            "If I would have known, I had acted differently.",
+            "Had I knew, I would act differently.",
+            "If I knew, I would have acted differently yesterday."
+          ],
+          "answer": 0,
+          "explanation": "Inversion with had forms a correct third conditional: Had I known...",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which sentence correctly uses the subjunctive mood?",
+          "options": [
+            "The manager insisted that he is present.",
+            "The manager insisted that he be present.",
+            "The manager insisted that he was present tomorrow.",
+            "The manager insisted him to be present."
+          ],
+          "answer": 1,
+          "explanation": "After insist that, formal English can use the base-form subjunctive be.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct inversion.",
+          "options": [
+            "Rarely I have seen such talent.",
+            "Rarely have I seen such talent.",
+            "Rarely I seen have such talent.",
+            "Rarely did I have seen such talent."
+          ],
+          "answer": 1,
+          "explanation": "A negative adverbial at the beginning triggers subject-auxiliary inversion.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which is a dangling modifier?",
+          "options": [
+            "Walking down the road, I saw a rainbow.",
+            "Walking down the road, the trees looked beautiful.",
+            "I saw a rainbow while walking down the road.",
+            "As I walked down the road, I saw a rainbow."
+          ],
+          "answer": 1,
+          "explanation": "The sentence incorrectly suggests the trees were walking.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct parallel construction.",
+          "options": [
+            "She likes reading, to swim, and cycling.",
+            "She likes to read, swimming, and to cycle.",
+            "She likes reading, swimming, and cycling.",
+            "She likes read, swim, and cycling."
+          ],
+          "answer": 2,
+          "explanation": "All three items use the same -ing grammatical form.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct sentence with a restrictive clause.",
+          "options": [
+            "My brother, who lives in Pune, is a doctor.",
+            "Students who submit the form will be considered.",
+            "The Sun, which is a star, provides light.",
+            "Riya, who won, thanked everyone."
+          ],
+          "answer": 1,
+          "explanation": "A restrictive clause identifies which students and is not set off by commas.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct usage.",
+          "options": [
+            "Between you and I, this is difficult.",
+            "Between you and me, this is difficult.",
+            "Between yourself and I, this is difficult.",
+            "Between I and you, this is difficult."
+          ],
+          "answer": 1,
+          "explanation": "The preposition between takes object pronouns: you and me.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which sentence correctly uses 'whom'?",
+          "options": [
+            "Whom is calling?",
+            "Whom did you invite?",
+            "Whom wrote this letter?",
+            "Whom is at the door?"
+          ],
+          "answer": 1,
+          "explanation": "Whom is the object of the verb invite.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct conditional sentence.",
+          "options": [
+            "If she were taller, she could reach it.",
+            "If she was taller, she will reach it.",
+            "If she is taller, she could reached it.",
+            "If she were taller, she can reached it."
+          ],
+          "answer": 0,
+          "explanation": "The hypothetical condition uses were + could + base verb.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct sentence.",
+          "options": [
+            "The data is convincing in all cases.",
+            "The data are convincing in this study.",
+            "The datas are convincing.",
+            "The data be convincing."
+          ],
+          "answer": 1,
+          "explanation": "Data is traditionally plural in formal academic usage; are is appropriate here.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Identify the sentence with a correctly placed modifier.",
+          "options": [
+            "She almost drove her children to school every day.",
+            "She drove her children to school almost every day.",
+            "Almost she drove her children to school every day.",
+            "She drove almost her children to school every day."
+          ],
+          "answer": 1,
+          "explanation": "Almost modifies every day, indicating frequency.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct punctuation for an independent clause followed by an explanation.",
+          "options": [
+            "The result was clear, the trial succeeded.",
+            "The result was clear: the trial succeeded.",
+            "The result was clear the trial succeeded.",
+            "The result was clear; because the trial succeeded."
+          ],
+          "answer": 1,
+          "explanation": "A colon can introduce an explanation of the preceding independent clause.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct form: Not only ___ late, but he also forgot the documents.",
+          "options": [
+            "he arrived",
+            "did he arrive",
+            "he did arrive",
+            "arrived he"
+          ],
+          "answer": 1,
+          "explanation": "Not only at the beginning requires inversion: did he arrive.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which word best completes the sentence: The evidence was ___ to support the claim.",
+          "options": [
+            "sufficient",
+            "sufficiency",
+            "sufficiently",
+            "suffice"
+          ],
+          "answer": 0,
+          "explanation": "Sufficient is the adjective needed after was.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct sentence using a cleft construction.",
+          "options": [
+            "It was Maya who solved the problem.",
+            "It Maya was who solved the problem.",
+            "It was Maya which solved the problem.",
+            "It were Maya who solved the problem."
+          ],
+          "answer": 0,
+          "explanation": "The cleft structure is It was + focus + who/that.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct form: I would rather you ___ tomorrow.",
+          "options": [
+            "come",
+            "came",
+            "will come",
+            "coming"
+          ],
+          "answer": 1,
+          "explanation": "Would rather + subject commonly takes the past form for a present or future preference.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct sentence.",
+          "options": [
+            "The committee have reached its decision.",
+            "The committee has reached its decision.",
+            "The committee are reached its decision.",
+            "The committee were reach its decision."
+          ],
+          "answer": 1,
+          "explanation": "Committee is treated as a singular unit in this sentence.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which sentence correctly uses a semicolon?",
+          "options": [
+            "I studied hard; therefore, I passed.",
+            "I studied; hard therefore I passed.",
+            "I studied hard,; therefore I passed.",
+            "I studied hard; because I passed."
+          ],
+          "answer": 0,
+          "explanation": "A semicolon can link independent clauses; therefore is followed by a comma.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct word: The new policy will ___ every department.",
+          "options": [
+            "effect",
+            "affect",
+            "effects",
+            "affection"
+          ],
+          "answer": 1,
+          "explanation": "Affect is the verb meaning to influence.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct sentence.",
+          "options": [
+            "No sooner had we arrived than it began to rain.",
+            "No sooner we had arrived when it began to rain.",
+            "No sooner had we arrived when it began to rain.",
+            "No sooner did we arrived than it began to rain."
+          ],
+          "answer": 0,
+          "explanation": "The standard correlative construction is no sooner...than.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct use of 'fewer' and 'less'.",
+          "options": [
+            "There is less errors in this report.",
+            "There are fewer errors in this report.",
+            "There are less errors in this report.",
+            "There is fewer error in this report."
+          ],
+          "answer": 1,
+          "explanation": "Errors are countable, so fewer is used.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which sentence has the correct subjunctive after 'suggested'?",
+          "options": [
+            "She suggested that he takes a break.",
+            "She suggested that he take a break.",
+            "She suggested him take a break.",
+            "She suggested that he took a break tomorrow."
+          ],
+          "answer": 1,
+          "explanation": "The base verb take is used in the mandative subjunctive.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct reported question.",
+          "options": [
+            "She asked me where did I live.",
+            "She asked me where I lived.",
+            "She asked where do I live.",
+            "She asked me where was I living?"
+          ],
+          "answer": 1,
+          "explanation": "Reported questions use statement word order and no question inversion.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct sentence.",
+          "options": [
+            "Having finished the report, the laptop was shut down.",
+            "Having finished the report, I shut down the laptop.",
+            "The report having finished, I shut down the laptop.",
+            "Having the report finished, shut down the laptop."
+          ],
+          "answer": 1,
+          "explanation": "The introductory participial phrase correctly modifies I.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct expression.",
+          "options": [
+            "Different than the original",
+            "Different from the original",
+            "Differently from the original one is",
+            "Difference than the original"
+          ],
+          "answer": 1,
+          "explanation": "Different from is the standard formal construction.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which sentence correctly uses an appositive?",
+          "options": [
+            "My friend Riya, a talented programmer, built the app.",
+            "My friend, Riya a talented programmer built the app.",
+            "My friend Riya a talented programmer, built the app.",
+            "My friend, a talented programmer built, the app."
+          ],
+          "answer": 0,
+          "explanation": "The appositive phrase is correctly enclosed by commas.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct form: The number of applicants ___ increasing.",
+          "options": [
+            "are",
+            "is",
+            "were",
+            "have"
+          ],
+          "answer": 1,
+          "explanation": "The subject phrase 'the number' is singular.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct form: A number of applicants ___ waiting.",
+          "options": [
+            "is",
+            "was",
+            "are",
+            "has"
+          ],
+          "answer": 2,
+          "explanation": "A number of means several, so it takes a plural verb.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the sentence with correct pronoun-antecedent agreement.",
+          "options": [
+            "Every student must bring their ID card.",
+            "Every student must bring his or her ID card.",
+            "Every students must bring his ID card.",
+            "Each students must bring their ID card."
+          ],
+          "answer": 1,
+          "explanation": "In traditional formal agreement, every student is singular and takes his or her.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Choose the correct phrase.",
+          "options": [
+            "The reason is because the file was missing.",
+            "The reason is that the file was missing.",
+            "The reason due to the file was missing.",
+            "The reason being because the file was missing."
+          ],
+          "answer": 1,
+          "explanation": "The concise standard construction is 'the reason is that'.",
+          "difficulty": "Hard"
+        }
+      ]
+    },
+    {
+      "name": "Computer Knowledge",
+      "questions": [
+        {
+          "question": "What does CPU stand for?",
+          "options": [
+            "Central Processing Unit",
+            "Computer Personal Unit",
+            "Central Program Utility",
+            "Control Processing User"
+          ],
+          "answer": 0,
+          "explanation": "CPU stands for Central Processing Unit.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which device is primarily used to enter text?",
+          "options": [
+            "Monitor",
+            "Keyboard",
+            "Speaker",
+            "Printer"
+          ],
+          "answer": 1,
+          "explanation": "A keyboard is an input device used to enter text.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which of these is an operating system?",
+          "options": [
+            "Windows",
+            "HTML",
+            "HTTP",
+            "SQL"
+          ],
+          "answer": 0,
+          "explanation": "Windows is an operating system.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What does URL stand for?",
+          "options": [
+            "Uniform Resource Locator",
+            "Universal Record Link",
+            "User Reference Location",
+            "Unified Resource List"
+          ],
+          "answer": 0,
+          "explanation": "URL stands for Uniform Resource Locator.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which memory is volatile?",
+          "options": [
+            "ROM",
+            "Hard disk",
+            "RAM",
+            "DVD"
+          ],
+          "answer": 2,
+          "explanation": "RAM loses its stored data when power is turned off.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which device displays visual output?",
+          "options": [
+            "Scanner",
+            "Monitor",
+            "Mouse",
+            "Microphone"
+          ],
+          "answer": 1,
+          "explanation": "A monitor displays visual output.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the full form of USB?",
+          "options": [
+            "Universal Serial Bus",
+            "United System Board",
+            "User Service Bus",
+            "Universal Storage Block"
+          ],
+          "answer": 0,
+          "explanation": "USB stands for Universal Serial Bus.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which is an example of a web browser?",
+          "options": [
+            "Google Chrome",
+            "Microsoft Excel",
+            "Windows Explorer",
+            "Notepad"
+          ],
+          "answer": 0,
+          "explanation": "Google Chrome is a web browser.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which key is commonly used to delete the character to the left of the cursor?",
+          "options": [
+            "Shift",
+            "Backspace",
+            "Ctrl",
+            "Alt"
+          ],
+          "answer": 1,
+          "explanation": "Backspace removes the character to the left of the cursor.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What does HTML primarily define?",
+          "options": [
+            "Web page structure",
+            "Computer hardware",
+            "Network cables",
+            "Antivirus rules"
+          ],
+          "answer": 0,
+          "explanation": "HTML structures content on web pages.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which of these is an output device?",
+          "options": [
+            "Mouse",
+            "Keyboard",
+            "Printer",
+            "Scanner"
+          ],
+          "answer": 2,
+          "explanation": "A printer produces output on paper.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the binary representation of decimal 2?",
+          "options": [
+            "01",
+            "10",
+            "11",
+            "100"
+          ],
+          "answer": 1,
+          "explanation": "Decimal 2 is binary 10.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which file extension is commonly used for a PDF document?",
+          "options": [
+            ".docx",
+            ".pdf",
+            ".xlsx",
+            ".pptx"
+          ],
+          "answer": 1,
+          "explanation": "PDF files use the .pdf extension.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What does Wi-Fi allow devices to do?",
+          "options": [
+            "Connect wirelessly to a network",
+            "Print without ink",
+            "Increase screen size",
+            "Charge faster"
+          ],
+          "answer": 0,
+          "explanation": "Wi-Fi provides wireless network connectivity.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which company develops the Android operating system platform?",
+          "options": [
+            "Google",
+            "Adobe",
+            "Intel",
+            "Oracle"
+          ],
+          "answer": 0,
+          "explanation": "Android is developed by Google-led teams and the Android Open Source Project.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the main purpose of antivirus software?",
+          "options": [
+            "Create presentations",
+            "Detect and help remove malicious software",
+            "Edit videos",
+            "Increase monitor resolution"
+          ],
+          "answer": 1,
+          "explanation": "Antivirus software helps detect, block and remove malware.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which component stores data permanently in a computer?",
+          "options": [
+            "RAM",
+            "Cache",
+            "SSD",
+            "Register"
+          ],
+          "answer": 2,
+          "explanation": "An SSD is non-volatile storage.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What does email stand for?",
+          "options": [
+            "Electronic mail",
+            "Express internet link",
+            "External memory",
+            "Encoded message"
+          ],
+          "answer": 0,
+          "explanation": "Email means electronic mail.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which symbol is commonly used in an email address?",
+          "options": [
+            "#",
+            "@",
+            "&",
+            "%"
+          ],
+          "answer": 1,
+          "explanation": "The @ symbol separates the user name from the domain.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which of these is a search engine?",
+          "options": [
+            "Bing",
+            "Bluetooth",
+            "Linux",
+            "PowerPoint"
+          ],
+          "answer": 0,
+          "explanation": "Bing is a web search engine.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What does the shortcut Ctrl+C usually do?",
+          "options": [
+            "Cut",
+            "Copy",
+            "Close",
+            "Compile"
+          ],
+          "answer": 1,
+          "explanation": "Ctrl+C copies selected content in many applications.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the smallest unit of digital information?",
+          "options": [
+            "Byte",
+            "Bit",
+            "Kilobyte",
+            "Pixel"
+          ],
+          "answer": 1,
+          "explanation": "A bit is a binary digit, 0 or 1.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which language is commonly used to style web pages?",
+          "options": [
+            "CSS",
+            "SQL",
+            "C",
+            "Bash"
+          ],
+          "answer": 0,
+          "explanation": "CSS controls the presentation and layout of web pages.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is a computer network?",
+          "options": [
+            "A group of connected devices",
+            "A type of keyboard",
+            "A single software file",
+            "A monitor setting"
+          ],
+          "answer": 0,
+          "explanation": "A network connects devices so they can communicate and share resources.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which one is a database management system?",
+          "options": [
+            "MySQL",
+            "Photoshop",
+            "PowerPoint",
+            "VLC"
+          ],
+          "answer": 0,
+          "explanation": "MySQL is a relational database management system.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What does WWW stand for?",
+          "options": [
+            "World Wide Web",
+            "Wide World Window",
+            "Web Working Wire",
+            "World Web Watch"
+          ],
+          "answer": 0,
+          "explanation": "WWW stands for World Wide Web.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which device is used to point and select items on screen?",
+          "options": [
+            "Mouse",
+            "Printer",
+            "Speaker",
+            "Projector"
+          ],
+          "answer": 0,
+          "explanation": "A mouse is a pointing input device.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What is the purpose of a folder?",
+          "options": [
+            "Organize files",
+            "Cool the CPU",
+            "Connect to Wi-Fi",
+            "Scan documents"
+          ],
+          "answer": 0,
+          "explanation": "Folders help organize files and other folders.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which of these is a programming language?",
+          "options": [
+            "Java",
+            "JPEG",
+            "HTTP",
+            "USB"
+          ],
+          "answer": 0,
+          "explanation": "Java is a general-purpose programming language.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "What does reboot mean?",
+          "options": [
+            "Restart a computer",
+            "Delete all files",
+            "Print a document",
+            "Disconnect the monitor"
+          ],
+          "answer": 0,
+          "explanation": "Reboot means to restart a computer or device.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which protocol is commonly used to securely browse websites?",
+          "options": [
+            "HTTP",
+            "HTTPS",
+            "FTP",
+            "SMTP"
+          ],
+          "answer": 1,
+          "explanation": "HTTPS uses TLS to protect communication between browser and website.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is the default port for HTTP?",
+          "options": [
+            "21",
+            "25",
+            "80",
+            "443"
+          ],
+          "answer": 2,
+          "explanation": "HTTP commonly uses TCP port 80.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which SQL command retrieves data from a table?",
+          "options": [
+            "INSERT",
+            "UPDATE",
+            "SELECT",
+            "DELETE"
+          ],
+          "answer": 2,
+          "explanation": "SELECT is used to query and retrieve rows.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What does DNS do?",
+          "options": [
+            "Translates domain names to IP addresses",
+            "Encrypts hard drives",
+            "Compresses images",
+            "Assigns file permissions"
+          ],
+          "answer": 0,
+          "explanation": "DNS resolves human-readable domain names to network addresses.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which data structure follows FIFO?",
+          "options": [
+            "Stack",
+            "Queue",
+            "Tree",
+            "Graph"
+          ],
+          "answer": 1,
+          "explanation": "A queue processes items in First In, First Out order.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which data structure follows LIFO?",
+          "options": [
+            "Queue",
+            "Stack",
+            "Linked list",
+            "Heap"
+          ],
+          "answer": 1,
+          "explanation": "A stack processes the most recently added item first.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is the time complexity of binary search on a sorted array?",
+          "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n²)"
+          ],
+          "answer": 1,
+          "explanation": "Binary search halves the search interval at each step.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which SQL clause filters rows before grouping?",
+          "options": [
+            "ORDER BY",
+            "WHERE",
+            "HAVING",
+            "LIMIT"
+          ],
+          "answer": 1,
+          "explanation": "WHERE filters individual rows before grouping.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What does a primary key ensure in a relational table?",
+          "options": [
+            "Unique row identification",
+            "Faster internet",
+            "Encrypted columns",
+            "Automatic backups"
+          ],
+          "answer": 0,
+          "explanation": "A primary key uniquely identifies each row and cannot be null.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which Java keyword is used to inherit a class?",
+          "options": [
+            "implements",
+            "extends",
+            "inherits",
+            "super"
+          ],
+          "answer": 1,
+          "explanation": "Java uses extends for class inheritance.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is an object in object-oriented programming?",
+          "options": [
+            "An instance of a class",
+            "A database query",
+            "A network protocol",
+            "A compiler error"
+          ],
+          "answer": 0,
+          "explanation": "An object is an instance of a class with state and behavior.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which HTTP status code means 'Not Found'?",
+          "options": [
+            "200",
+            "301",
+            "404",
+            "500"
+          ],
+          "answer": 2,
+          "explanation": "HTTP 404 indicates that the requested resource was not found.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which device forwards packets between different networks?",
+          "options": [
+            "Switch",
+            "Router",
+            "Hub",
+            "Repeater"
+          ],
+          "answer": 1,
+          "explanation": "A router forwards packets between networks using IP addresses.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What does IDE stand for?",
+          "options": [
+            "Integrated Development Environment",
+            "Internet Data Exchange",
+            "Internal Design Engine",
+            "Integrated Disk Extension"
+          ],
+          "answer": 0,
+          "explanation": "An IDE combines tools for writing, building and debugging software.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which normal form removes partial dependency on a composite key?",
+          "options": [
+            "1NF",
+            "2NF",
+            "3NF",
+            "BCNF only"
+          ],
+          "answer": 1,
+          "explanation": "Second Normal Form removes partial functional dependencies.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is the purpose of a compiler?",
+          "options": [
+            "Translate source code into another form, often machine code",
+            "Manage email",
+            "Store photos",
+            "Route packets"
+          ],
+          "answer": 0,
+          "explanation": "A compiler translates source code into executable or intermediate code.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which IP version uses 128-bit addresses?",
+          "options": [
+            "IPv4",
+            "IPv5",
+            "IPv6",
+            "IPX"
+          ],
+          "answer": 2,
+          "explanation": "IPv6 addresses are 128 bits long.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is the main function of an operating system kernel?",
+          "options": [
+            "Manage core system resources",
+            "Design web pages",
+            "Edit spreadsheets",
+            "Create database tables"
+          ],
+          "answer": 0,
+          "explanation": "The kernel manages CPU, memory, devices and system calls.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which Java collection does not allow duplicate elements?",
+          "options": [
+            "ArrayList",
+            "HashSet",
+            "LinkedList",
+            "Vector"
+          ],
+          "answer": 1,
+          "explanation": "A HashSet stores unique elements.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What does API stand for?",
+          "options": [
+            "Application Programming Interface",
+            "Applied Program Internet",
+            "Automatic Process Instruction",
+            "Application Protocol Input"
+          ],
+          "answer": 0,
+          "explanation": "An API defines how software components communicate.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which testing checks individual functions or components?",
+          "options": [
+            "Unit testing",
+            "Acceptance testing",
+            "Load testing",
+            "System testing"
+          ],
+          "answer": 0,
+          "explanation": "Unit testing focuses on small, isolated units of code.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What does Git primarily track?",
+          "options": [
+            "Changes to files and source code",
+            "CPU temperature",
+            "Internet speed",
+            "Battery health"
+          ],
+          "answer": 0,
+          "explanation": "Git is a distributed version control system.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which SQL command changes existing rows?",
+          "options": [
+            "ALTER",
+            "UPDATE",
+            "CREATE",
+            "GRANT"
+          ],
+          "answer": 1,
+          "explanation": "UPDATE modifies existing table rows.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is the purpose of a foreign key?",
+          "options": [
+            "Link related tables",
+            "Encrypt a password",
+            "Sort a table",
+            "Create a backup"
+          ],
+          "answer": 0,
+          "explanation": "A foreign key references a key in another or the same table.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which network topology connects devices to a central switch or hub?",
+          "options": [
+            "Ring",
+            "Bus",
+            "Star",
+            "Mesh"
+          ],
+          "answer": 2,
+          "explanation": "In a star topology, devices connect to a central node.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What does RAM stand for?",
+          "options": [
+            "Random Access Memory",
+            "Read And Modify",
+            "Rapid Application Module",
+            "Remote Access Machine"
+          ],
+          "answer": 0,
+          "explanation": "RAM stands for Random Access Memory.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which Java feature allows the same method name with different parameter lists?",
+          "options": [
+            "Overloading",
+            "Overriding",
+            "Encapsulation",
+            "Casting"
+          ],
+          "answer": 0,
+          "explanation": "Method overloading uses the same name with different parameter lists.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What is a firewall used for?",
+          "options": [
+            "Control incoming and outgoing network traffic",
+            "Increase RAM capacity",
+            "Format documents",
+            "Compile Java"
+          ],
+          "answer": 0,
+          "explanation": "A firewall applies traffic rules to help protect networks and devices.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which HTML element creates a hyperlink?",
+          "options": [
+            "<p>",
+            "<a>",
+            "<img>",
+            "<table>"
+          ],
+          "answer": 1,
+          "explanation": "The anchor element <a> creates hyperlinks.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What does CRUD represent in data operations?",
+          "options": [
+            "Create, Read, Update, Delete",
+            "Copy, Run, Upload, Download",
+            "Connect, Route, Use, Disconnect",
+            "Compile, Review, Undo, Deploy"
+          ],
+          "answer": 0,
+          "explanation": "CRUD names the four basic data operations.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "In database transactions, what does ACID's 'I' represent?",
+          "options": [
+            "Integrity",
+            "Isolation",
+            "Indexing",
+            "Integration"
+          ],
+          "answer": 1,
+          "explanation": "Isolation controls how concurrent transactions interact.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which algorithmic technique is used by merge sort?",
+          "options": [
+            "Greedy method",
+            "Divide and conquer",
+            "Backtracking only",
+            "Dynamic hashing"
+          ],
+          "answer": 1,
+          "explanation": "Merge sort divides the array, sorts parts, then merges them.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "What is the worst-case time complexity of quicksort?",
+          "options": [
+            "O(log n)",
+            "O(n)",
+            "O(n log n)",
+            "O(n²)"
+          ],
+          "answer": 3,
+          "explanation": "Highly unbalanced partitions can produce quadratic time.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which CAP theorem trade-off concerns consistency, availability and partition tolerance?",
+          "options": [
+            "A distributed system cannot guarantee all three simultaneously during a partition",
+            "A database must use all three at all times",
+            "It applies only to local files",
+            "It describes CPU scheduling"
+          ],
+          "answer": 0,
+          "explanation": "The CAP theorem says that during a network partition, a distributed system must trade off consistency and availability.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "What is a deadlock in operating systems?",
+          "options": [
+            "Processes wait indefinitely for resources held by one another",
+            "A process finishes normally",
+            "A file is compressed",
+            "The CPU is idle"
+          ],
+          "answer": 0,
+          "explanation": "Deadlock is a condition where processes are stuck waiting for each other's resources.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which normal form addresses transitive dependencies of non-key attributes?",
+          "options": [
+            "1NF",
+            "2NF",
+            "3NF",
+            "4NF"
+          ],
+          "answer": 2,
+          "explanation": "Third Normal Form removes transitive dependencies of non-key attributes.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "In Java, what does the 'volatile' keyword primarily guarantee?",
+          "options": [
+            "Visibility of updates across threads",
+            "Atomicity of all operations",
+            "Automatic object deletion",
+            "Method overloading"
+          ],
+          "answer": 0,
+          "explanation": "Volatile ensures reads and writes of that variable have visibility guarantees across threads.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which cryptographic technique uses a public key and a private key pair?",
+          "options": [
+            "Symmetric encryption",
+            "Asymmetric encryption",
+            "Hashing only",
+            "Run-length encoding"
+          ],
+          "answer": 1,
+          "explanation": "Asymmetric cryptography uses mathematically related public and private keys.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "What is the purpose of a cryptographic hash function?",
+          "options": [
+            "Produce a fixed-length digest from input data",
+            "Recover the original password",
+            "Compress video without loss",
+            "Assign IP addresses"
+          ],
+          "answer": 0,
+          "explanation": "A hash function maps input data to a fixed-length digest and is designed to be one-way.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which scheduling algorithm can cause starvation of low-priority processes?",
+          "options": [
+            "First Come First Served",
+            "Priority scheduling",
+            "Round Robin with equal slices",
+            "FIFO disk scheduling"
+          ],
+          "answer": 1,
+          "explanation": "Low-priority processes may wait indefinitely if higher-priority jobs keep arriving.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "What does a B-tree primarily support efficiently?",
+          "options": [
+            "Balanced search, insertion and deletion",
+            "Only stack operations",
+            "Image rendering",
+            "Packet encryption"
+          ],
+          "answer": 0,
+          "explanation": "B-trees are balanced search trees designed for efficient storage and retrieval.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which join returns all rows from the left table and matching rows from the right table?",
+          "options": [
+            "INNER JOIN",
+            "RIGHT JOIN",
+            "LEFT JOIN",
+            "CROSS JOIN"
+          ],
+          "answer": 2,
+          "explanation": "LEFT JOIN preserves all left-table rows and fills unmatched right columns with NULL.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "What is the main purpose of a database index?",
+          "options": [
+            "Speed up data retrieval",
+            "Guarantee every query is free",
+            "Encrypt table contents",
+            "Replace all constraints"
+          ],
+          "answer": 0,
+          "explanation": "Indexes can accelerate lookups, though they add storage and write overhead.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "In networking, what does TCP provide?",
+          "options": [
+            "Connection-oriented reliable byte-stream delivery",
+            "Unreliable connectionless datagrams",
+            "Domain name resolution",
+            "Wireless encryption only"
+          ],
+          "answer": 0,
+          "explanation": "TCP provides reliable, ordered byte-stream transport.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which design principle recommends that a class have one reason to change?",
+          "options": [
+            "Open-closed principle",
+            "Single responsibility principle",
+            "Liskov substitution principle",
+            "Dependency inversion principle"
+          ],
+          "answer": 1,
+          "explanation": "The Single Responsibility Principle gives a class one primary responsibility.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "What is polymorphism in object-oriented programming?",
+          "options": [
+            "One interface or superclass reference can represent different concrete types",
+            "Hiding all variables",
+            "Storing data in files",
+            "Converting source code to binary"
+          ],
+          "answer": 0,
+          "explanation": "Polymorphism allows different implementations to be used through a common type.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which garbage collection concept identifies objects reachable from root references?",
+          "options": [
+            "Marking",
+            "Fragmentation",
+            "Paging",
+            "Spooling"
+          ],
+          "answer": 0,
+          "explanation": "Tracing collectors mark objects reachable from roots before reclaiming unreachable objects.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "What is a race condition?",
+          "options": [
+            "Program behavior depends on unpredictable timing of concurrent operations",
+            "A CPU completes a benchmark",
+            "A network route is shortest",
+            "A database has duplicate columns"
+          ],
+          "answer": 0,
+          "explanation": "A race condition occurs when concurrent operations access shared state without adequate coordination.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which protocol is used to securely transfer files over an SSH connection?",
+          "options": [
+            "TFTP",
+            "SFTP",
+            "Telnet",
+            "POP3"
+          ],
+          "answer": 1,
+          "explanation": "SFTP provides file transfer over the SSH protocol.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "What is the purpose of a database transaction's COMMIT operation?",
+          "options": [
+            "Make transaction changes permanent",
+            "Undo all changes",
+            "Lock the entire server forever",
+            "Create a new schema"
+          ],
+          "answer": 0,
+          "explanation": "COMMIT successfully ends a transaction and makes its changes durable.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which algorithm finds shortest paths from one source with non-negative edge weights?",
+          "options": [
+            "Kruskal's algorithm",
+            "Dijkstra's algorithm",
+            "Prim's algorithm",
+            "KMP algorithm"
+          ],
+          "answer": 1,
+          "explanation": "Dijkstra's algorithm solves the single-source shortest path problem for non-negative weights.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "What does the LRU cache replacement policy remove?",
+          "options": [
+            "The most recently used item",
+            "The least recently used item",
+            "The largest item",
+            "A random item only"
+          ],
+          "answer": 1,
+          "explanation": "LRU evicts the item that has not been used for the longest time.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which attack attempts to make a service unavailable by overwhelming it with traffic?",
+          "options": [
+            "Phishing",
+            "Denial of Service",
+            "SQL normalization",
+            "Session serialization"
+          ],
+          "answer": 1,
+          "explanation": "A denial-of-service attack overwhelms a service or its resources.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "In REST, which HTTP method is generally intended to retrieve a resource?",
+          "options": [
+            "POST",
+            "GET",
+            "PATCH",
+            "DELETE"
+          ],
+          "answer": 1,
+          "explanation": "GET is the standard safe method for retrieving a representation.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "What is the output of bitwise AND: 1100 AND 1010?",
+          "options": [
+            "1000",
+            "1110",
+            "0100",
+            "0010"
+          ],
+          "answer": 0,
+          "explanation": "Only bit positions set to 1 in both operands remain: 1000.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which data structure is commonly used for breadth-first search?",
+          "options": [
+            "Stack",
+            "Queue",
+            "Heap",
+            "Hash map only"
+          ],
+          "answer": 1,
+          "explanation": "BFS uses a queue to visit vertices level by level.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "What does database denormalization typically trade for faster reads?",
+          "options": [
+            "Some redundancy and more complex updates",
+            "All storage",
+            "Referential integrity automatically",
+            "Every index"
+          ],
+          "answer": 0,
+          "explanation": "Denormalization may duplicate data to reduce joins or improve read performance.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which consistency model guarantees that once a write completes, subsequent reads see that write?",
+          "options": [
+            "Eventual consistency",
+            "Read-your-writes consistency",
+            "Weak consistency only",
+            "No consistency"
+          ],
+          "answer": 1,
+          "explanation": "Read-your-writes ensures a client sees its own completed writes in subsequent reads.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "What is the primary purpose of a nonce in many security protocols?",
+          "options": [
+            "Provide a value used once to help prevent replay",
+            "Store a user's password",
+            "Compress a public key",
+            "Replace encryption"
+          ],
+          "answer": 0,
+          "explanation": "A nonce is a number used once and can help ensure freshness or prevent replay.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which compiler phase typically checks whether tokens follow grammatical structure?",
+          "options": [
+            "Lexical analysis",
+            "Syntax analysis",
+            "Code generation",
+            "Linking"
+          ],
+          "answer": 1,
+          "explanation": "Syntax analysis parses tokens according to the language grammar.",
+          "difficulty": "Hard"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/quizMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF6F0"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="QUIZ MASTER"
+            android:textColor="#9B8068"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/tvQuestionNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Question 1 of 5"
+            android:textColor="#6F4E37"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="45dp"/>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="20dp">
+
+            <ProgressBar
+                android:id="@+id/quizProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp"
+                android:layout_height="8dp"
+                android:layout_weight="1"
+                android:max="5"
+                android:progress="0"
+                android:progressTint="#6F4E37"
+                android:progressBackgroundTint="#D8C5B1"/>
+
+            <TextView
+                android:id="@+id/tvTimer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="00:15"
+                android:textColor="#6F4E37"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:layout_marginStart="16dp"/>
+
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/tvQuestion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="What is the capital of India?"
+            android:textColor="#493729"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="30dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgOptions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rbOption1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="Mumbai"
+                android:textColor="#6F4E37"
+                android:textSize="17sp"
+                android:background="@drawable/bg_option"
+                android:buttonTint="#6F4E37"
+                android:layout_marginBottom="14dp"/>
+
+            <RadioButton
+                android:id="@+id/rbOption2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="New Delhi"
+                android:textColor="#6F4E37"
+                android:textSize="17sp"
+                android:background="@drawable/bg_option"
+                android:buttonTint="#6F4E37"
+                android:layout_marginBottom="14dp"/>
+
+            <RadioButton
+                android:id="@+id/rbOption3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="Kolkata"
+                android:textColor="#6F4E37"
+                android:textSize="17sp"
+                android:background="@drawable/bg_option"
+                android:buttonTint="#6F4E37"
+                android:layout_marginBottom="14dp"/>
+
+            <RadioButton
+                android:id="@+id/rbOption4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="Chennai"
+                android:textColor="#6F4E37"
+                android:textSize="17sp"
+                android:background="@drawable/bg_option"
+                android:buttonTint="#6F4E37"/>
+
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnNext"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Next Question →"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:background="@drawable/bg_start_button"
+            android:backgroundTint="@null"
+            android:textAllCaps="false"
+            android:layout_marginTop="35dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

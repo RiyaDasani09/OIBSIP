@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Quiz App</string>
+    <string name="app_title">Quiz Master</string>
+    <string name="app_subtitle">Challenge Your Knowledge</string>
+    <string name="welcome_description">Ready to test what you know? Explore interesting questions, choose the right answers and discover your score!</string>
+    <string name="quiz_features">What Awaits You?</string>
+    <string name="quiz_feature_details">Multiple Choice Questions\nInstant Answer Feedback\nFinal Score and Results\nPlay Again Anytime</string>
+    <string name="start_quiz">Start Quiz  →</string>
+    <string name="welcome_footer">Learn • Think • Achieve</string>
+    <string name="brain_image_description">Brain illustration</string>
+    <string name="select_subject_error">Please select a subject.</string>
+    <string name="selected_subject">Selected Subject: %1$s</string>
+</resources>
