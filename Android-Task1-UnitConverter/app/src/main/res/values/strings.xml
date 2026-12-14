@@ -1,0 +1,21 @@
+
+<resources>
+    <string name="app_name">Unit Converter</string>
+    <string name="subtitle">Convert units quickly and easily</string>
+    <string name="select_category">Select Category</string>
+    <string name="enter_value">Enter Value</string>
+    <string name="input_hint">Enter numeric value</string>
+    <string name="from_unit">From Unit</string>
+    <string name="to_unit">To Unit</string>
+    <string name="convert">CONVERT</string>
+    <string name="conversion_result">CONVERSION RESULT</string>
+    <string name="result_placeholder">Your result will appear here</string>
+    <string name="convert_units_quickly_and_easily">Convert units quickly and easily</string>
+    <string name="Enter_value">Enyer_value\n</string>
+    <string name="Enter_numeric_value">enter_numeric_value</string>
+    <string name="Unit_converter">Unit_converter</string>
+    <string name="From_unit">From_unit</string>
+    <string name="To_unit">To_unit</string>
+    <string name="CONVERT">CONVERT\n</string>
+    <string name="Your_result_will_appear_here">Your_result_will_appear_here</string>
+</resources>
